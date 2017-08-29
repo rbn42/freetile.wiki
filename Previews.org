@@ -1,7 +1,5 @@
 * Previews
-- Compiz Reloaded
-[[screenshot.png]]
-      [[https://github.com/rbn42/gif/raw/master/compiz.gif]]
+- Compiz Reloaded [[screenshot.png]]      [[https://github.com/rbn42/gif/raw/master/compiz.gif]]
 - Gnome
       [[https://github.com/rbn42/gif/raw/master/gnome.gif]]
 - Xfce4
