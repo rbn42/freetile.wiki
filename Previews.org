@@ -1,6 +1,7 @@
 * Previews
 - Compiz Reloaded
   [[screenshot.png]]    
+  [[compiz2.png]]
   [[compiz.gif]]
 - Gnome
   [[gnome.gif]]
