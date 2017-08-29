@@ -1,6 +1,6 @@
 * Previews
 - Compiz Reloaded
-[[https://github.com/rbn42/freetile/wiki/screenshot.png]]
+[[screenshot.png]]
       #+CAPTION: compiz
       #+NAME:   fig:compiz
       [[https://github.com/rbn42/gif/raw/master/compiz.gif]]
