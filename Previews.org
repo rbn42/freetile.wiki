@@ -1,8 +1,10 @@
 * Previews
-- Compiz Reloaded [[screenshot.png]]      [[https://github.com/rbn42/gif/raw/master/compiz.gif]]
+- Compiz Reloaded
+  [[screenshot.png]]    
+  [[compiz.gif]]
 - Gnome
-      [[https://github.com/rbn42/gif/raw/master/gnome.gif]]
+  [[gnome.gif]]
 - Xfce4
- [[https://user-images.githubusercontent.com/8784753/29739779-77898372-8a9a-11e7-8e80-d9579e1b4df5.gif]]
+  [[xfce4.gif]]
 - KDE5 
-      [[https://github.com/rbn42/gif/raw/master/kde.gif]]
+  [[kde.gif]]
